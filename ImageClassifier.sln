@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImageClassifier", "ImageClassifier\ImageClassifier.csproj", "{B92B4B50-6816-4EB8-89F9-15F97F8C0A97}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelEgitimi", "ModelEgitimi\ModelEgitimi.csproj", "{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{B92B4B50-6816-4EB8-89F9-15F97F8C0A97}.Release|x64.Build.0 = Release|Any CPU
 		{B92B4B50-6816-4EB8-89F9-15F97F8C0A97}.Release|x86.ActiveCfg = Release|Any CPU
 		{B92B4B50-6816-4EB8-89F9-15F97F8C0A97}.Release|x86.Build.0 = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|x64.Build.0 = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Debug|x86.Build.0 = Debug|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|x64.ActiveCfg = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|x64.Build.0 = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|x86.ActiveCfg = Release|Any CPU
+		{9B30CAB3-9EC6-4B25-8BA8-C1A61B806960}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
